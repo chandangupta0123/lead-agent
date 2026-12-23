@@ -1,0 +1,13 @@
+.venv/
+.env
+__pycache__/
+cache/
+*.tmp
+demo/
+tmp*/
+
+.env
+.venv/
+__pycache__/
+replay.json
+.cache/

@@ -1,0 +1,41 @@
+{
+  "pages": [
+    {
+      "url": "https://supabase.com/",
+      "text": "Skip to content\nSign inStart your project\nDashboard\nBuild in a weekendScale to millions\nStart your p"
+    },
+    {
+      "url": "https://supabase.com/blog/authors/paul_copplestone",
+      "text": "Supabase Blog\nPaul Copplestone\nCEO and Co-Founder\nSupabase is acquiring Turso\ncompany\nPublished 2 Oct 2026\nSupabase Series F\nPublished 4 Jun 2026\n100,000 GitHub stars\nPublished 2 Apr 2026\nSupabase incident on February 12, 2026\nproduct\nPublished 13 Feb 2026\nHydra joins Supabase\nPublished 10 Feb 2026\nBKND joins Supabase\nPublished 3 Feb 2026\nSupabase Security Retro: 2025\nPublished 7 Jan 2026\nTriplit joins Supabase\nPublished 8 Oct 202"
+    },
+    {
+      "url": "https://supabase.com/blog/authors/ant_wilson",
+      "text": "Ant Wilson\nCTO and Co-Founder\nSupabase Open Source Hackathon 2024\nPublished 12 Apr 2024\nSupabase Beta December 2023\nPublished 5 Jan 2024\nSupabase Beta November 2023\nPublished 5 Dec 2023\nSupabase Launch Week X Hackathon\nSupabase Beta October 2023\nPublished 6 Nov 2023\nSupabase Beta September 2023\nPublished 4 Oct 2023\nSupabase Beta August 2023\nPublished 8 Sep 2023\nWhy we'll stay remote\nPublished 5 Aug 2023\nSupabase Beta"
+    },
+    {
+      "url": "https://supabase.com/company",
+      "text": "ase raises $80M Series B for its open source Firebase alternative\nSupabase Announces $80 Million Series B Led by Felicis\nOur investment in Supabase\nPODCAST\nElixir at Supabase with Paul Copplestone\nAnt Wilson on Supabase\nLogflare with Chase Granberry\nOpen-source is winning over developers and investors\nSupabase is all in on Postgres\nSupabase with Paul Copplestone\nOpen Source Firebase Alternative with Paul Copplestone of Supabase\nTeam\nSupabase is fully remote, with a strong affinity for open source maintainers and ex-Founders. Our engineering team is made up of developers from AWS, Google, Palan ... eries B for its open source Firebase alternative\nSupabase Announces $80 Million Series B Led by Felicis\nOur investment in Supabase\nPODCAST\nElixir at Supabase with Paul Copplestone\nAnt Wilson on Supabase\nLogflare with Chase Granberry\nOpen-source is winning over developers and investors\nSupabase is all in on Postgres\nSupabase with Paul Copplestone\nOpen Source Firebase Alternative with Paul Copplestone of Supabase\nTeam\nSupabase is fully remote, with a strong affinity for open source maintainers and ex-Founders. Our engineering team is made up of developers from AWS, Google, Palantir, Stripe, and "
+    },
+    {
+      "url": "https://supabase.com/contact-us",
+      "text": "\nEvents\nFor hackathon or event sponsorship requests. While we can't sponsor every event, we'd love to hear about yours. We'll follow up if it's a good fit.\nGrievance Officer\nAttn: Tracy Lane\nIn jurisdictions that require the designation of a Grievance Officer or similar compliance contact, Tracy Lane, General Counsel of Supabase, Inc., serves in that role. Formal complaints, regulatory inquiries, or legally required grievance submissions may be directed to the email above.\nSupabase will acknowledge receipt of grievances and respond within the timeframe required by applicable law."
+    },
+    {
+      "url": "https://supabase.com/pricing",
+      "text": "Predictable pricing, designed to scale\nStart building for free, collaborate with your team, then sca"
+    },
+    {
+      "url": "https://supabase.com/careers",
+      "text": "Supabase Careers\nWe're on a mission to build the best developer platform\nExplore remote opportunitie"
+    }
+  ],
+  "emails": [
+    "abuse@supabase.com",
+    "help-events@supabase.com",
+    "legal@supabase.com",
+    "privacy@supabase.com",
+    "security@supabase.com"
+  ],
+  "profiles": {},
+  "errors": []
+}

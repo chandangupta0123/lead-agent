@@ -1,0 +1,29 @@
+{
+  "overview": "Supabase is a developer platform that provides a Postgres database with integrated authentication, storage, and serverless edge functions. The company enables developers to build and scale applications using open source infrastructure.",
+  "audience": "Software developers and engineering teams building web or mobile applications.",
+  "emails": [
+    "abuse@supabase.com",
+    "help-events@supabase.com",
+    "legal@supabase.com",
+    "privacy@supabase.com",
+    "security@supabase.com"
+  ],
+  "leadership": [
+    {
+      "name": "Paul Copplestone",
+      "title": "CEO and Co-Founder",
+      "linkedin": null
+    },
+    {
+      "name": "Ant Wilson",
+      "title": "CTO and Co-Founder",
+      "linkedin": null
+    },
+    {
+      "name": "Tracy Lane",
+      "title": "General Counsel",
+      "linkedin": null
+    }
+  ],
+  "confidence": 1.0
+}

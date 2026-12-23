@@ -1,0 +1,135 @@
+[
+  {
+    "domain": "postman.com",
+    "status": "ok",
+    "sources": [
+      "https://www.postman.com/",
+      "https://www.postman.com/company/about-postman/",
+      "https://www.postman.com/company/contact-us/",
+      "https://www.postman.com/pricing/",
+      "https://www.postman.com/company/careers/"
+    ],
+    "warnings": [],
+    "data": {
+      "overview": "Postman provides a comprehensive API platform that streamlines the development, testing, and management of APIs throughout their lifecycle. The company offers integrated tools for AI-driven automation, performance monitoring, and collaborative governance across global organizations.",
+      "audience": "Developers, API engineers, quality assurance teams, and enterprise organizations seeking API lifecycle management.",
+      "emails": [
+        "info@postman.com",
+        "info-jp@postman.com",
+        "accommodations@postman.com"
+      ],
+      "leadership": [
+        {
+          "name": "Abhinav Asthana",
+          "title": "CEO and co-founder",
+          "linkedin": null
+        },
+        {
+          "name": "Ankit Sobti",
+          "title": "co-founder",
+          "linkedin": null
+        },
+        {
+          "name": "Abhijit Kane",
+          "title": "co-founder",
+          "linkedin": null
+        }
+      ],
+      "confidence": 1.0
+    },
+    "usage": {
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4898,
+      "output_tokens": 236,
+      "estimated_usd": 0.0008763
+    }
+  },
+  {
+    "domain": "supabase.com",
+    "status": "partial",
+    "sources": [
+      "https://supabase.com/blog/authors/paul_copplestone",
+      "https://supabase.com/blog/authors/ant_wilson",
+      "https://supabase.com/company",
+      "https://supabase.com/contact-us",
+      "https://supabase.com/pricing",
+      "https://supabase.com/careers"
+    ],
+    "warnings": [
+      "https://supabase.com/ Page.wait_for_function: Timeout 7000ms exceeded."
+    ],
+    "data": {
+      "overview": "Supabase provides an open source Postgres development platform that includes authentication, database services, and edge functions. The company operates as a fully remote entity focused on supporting developers and maintaining open source infrastructure.",
+      "audience": "Developers and engineering teams building web or mobile applications who require scalable Postgres backend solutions.",
+      "emails": [
+        "abuse@supabase.com",
+        "help-events@supabase.com",
+        "legal@supabase.com",
+        "privacy@supabase.com",
+        "security@supabase.com"
+      ],
+      "leadership": [
+        {
+          "name": "Paul Copplestone",
+          "title": "CEO and Co-Founder",
+          "linkedin": null
+        },
+        {
+          "name": "Ant Wilson",
+          "title": "CTO and Co-Founder",
+          "linkedin": null
+        },
+        {
+          "name": "Tracy Lane",
+          "title": "General Counsel",
+          "linkedin": null
+        }
+      ],
+      "confidence": 1.0
+    },
+    "usage": {
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6773,
+      "output_tokens": 240,
+      "estimated_usd": 0.00115995
+    }
+  },
+  {
+    "domain": "vapi.ai",
+    "status": "ok",
+    "sources": [
+      "https://vapi.ai/",
+      "https://vapi.ai/blog/vapicon-2026-round-up-recordings",
+      "https://vapi.ai/privacy",
+      "https://vapi.ai/pricing",
+      "https://vapi.ai/careers"
+    ],
+    "warnings": [],
+    "data": {
+      "overview": "Vapi provides a unified platform for building, deploying, and monitoring scalable voice AI agents. The service offers orchestration tools and enterprise-grade infrastructure to facilitate automated customer interactions.",
+      "audience": "Developers and enterprise businesses seeking to implement automated voice solutions for customer support, recruiting, and operational scaling.",
+      "emails": [
+        "support@vapi.ai"
+      ],
+      "leadership": [
+        {
+          "name": "Jordan Dearsley",
+          "title": "CEO",
+          "linkedin": null
+        },
+        {
+          "name": "Steven Diaz",
+          "title": "Engineering Manager",
+          "linkedin": null
+        }
+      ],
+      "confidence": 0.9
+    },
+    "usage": {
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5511,
+      "output_tokens": 167,
+      "estimated_usd": 0.00092685
+    }
+  }
+]

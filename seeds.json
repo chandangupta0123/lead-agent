@@ -1,0 +1,13 @@
+{
+  "postman.com": [
+    "https://www.postman.com/company/about-postman/"
+  ],
+  "supabase.com": [
+    "https://supabase.com/blog/authors/paul_copplestone",
+    "https://supabase.com/blog/authors/ant_wilson"
+  ],
+  "vapi.ai": [
+    "https://vapi.ai/blog/vapicon-2026-round-up-recordings",
+    "https://vapi.ai/privacy"
+  ]
+}

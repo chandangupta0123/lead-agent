@@ -1,0 +1,25 @@
+{
+  "overview": "Vapi provides a comprehensive platform for businesses to build, deploy, and monitor scalable voice AI agents. The platform offers orchestration, integration, and performance tools to facilitate real-time conversational experiences.",
+  "audience": "Developers and enterprise organizations in industries such as healthcare, staffing, and marketplaces seeking to implement voice automation at scale.",
+  "emails": [
+    "support@vapi.ai"
+  ],
+  "leadership": [
+    {
+      "name": "Jordan Dearsley",
+      "title": "CEO",
+      "linkedin": null
+    },
+    {
+      "name": "Steven Diaz",
+      "title": "Engineering Manager",
+      "linkedin": null
+    },
+    {
+      "name": "Lisa Gohil",
+      "title": "Platform Lead",
+      "linkedin": null
+    }
+  ],
+  "confidence": 0.9
+}

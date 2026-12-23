@@ -1,0 +1,27 @@
+{
+  "overview": "Postman provides a comprehensive API platform designed to streamline the entire API lifecycle from development to production. The company offers tools for building, testing, monitoring, and managing APIs across global organizations.",
+  "audience": "Software developers, API engineers, quality assurance teams, and enterprise organizations building or managing API ecosystems.",
+  "emails": [
+    "accommodations@postman.com",
+    "info-jp@postman.com",
+    "info@postman.com"
+  ],
+  "leadership": [
+    {
+      "name": "Abhinav Asthana",
+      "title": "CEO and co-founder",
+      "linkedin": null
+    },
+    {
+      "name": "Ankit Sobti",
+      "title": "Co-founder",
+      "linkedin": null
+    },
+    {
+      "name": "Abhijit Kane",
+      "title": "Co-founder",
+      "linkedin": null
+    }
+  ],
+  "confidence": 1.0
+}
