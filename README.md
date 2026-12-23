@@ -33,7 +33,7 @@ On macOS or Linux, use `cp .env.example .env`. Skip the copy if you already have
 Leave `BROWSER_CHANNEL` empty to use Playwright's bundled Chromium. On Windows, you can optionally skip the Chromium download by setting `BROWSER_CHANNEL` to `edge-cdp`, `chrome` (falls back to Brave if missing), or `brave` to launch a local Chromium browser via CDP.
 
 ```powershell
-python main.py postman.com supabase.com vapi.ai --output live.json
+python main.py postman.com supabase.com vapi.ai --output output.json
 ```
 
 Omitting domains selects those three targets. Usage includes prompt, output, and thinking tokens when reported by Gemini. `INPUT_PER_M` and `OUTPUT_PER_M` specify estimated USD per million tokens.
